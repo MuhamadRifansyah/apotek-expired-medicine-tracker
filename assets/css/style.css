@@ -1,0 +1,74 @@
+/* assets/css/style.css */
+
+/* ... (kode CSS lainnya) ... */
+body {
+    overflow-x: hidden;
+}
+
+#wrapper {
+    display: flex;
+    position: relative; /* Diperlukan agar z-index bekerja dengan benar */
+}
+
+/* --- LOGIKA SIDEBAR UTAMA (MOBILE FIRST) --- */
+#sidebar-wrapper {
+    /* Kunci 1: Atur posisi menjadi fixed agar "melayang" */
+    position: fixed; 
+    /* Kunci 2: Pastikan selalu di lapisan paling atas */
+    z-index: 1000;   
+    
+    min-height: 100vh;
+    width: 250px;
+    background-color: #212529;
+    
+    /* Sembunyikan sidebar ke kiri secara default */
+    margin-left: -250px; 
+    transition: margin .25s ease-out;
+}
+
+/* Saat .toggled, sidebar muncul dari kiri */
+#wrapper.toggled #sidebar-wrapper {
+    margin-left: 0;
+}
+
+#page-content-wrapper {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Sisa style (heading, active item) tetap sama */
+.sidebar-heading {
+    padding: 0.875rem 1.25rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.list-group-item.active {
+    background-color: #0d6efd !important;
+    border-color: #0d6efd !important;
+}
+
+
+/* --- ATURAN UNTUK LAYAR BESAR (DESKTOP) --- */
+@media (min-width: 992px) {
+    #sidebar-wrapper {
+        /* Kembalikan ke posisi normal di desktop (bukan overlay) */
+        position: relative; 
+        /* Tampilkan sidebar secara permanen */
+        margin-left: 0; 
+    }
+
+    /* Saat di-toggle di layar besar, sidebar akan bersembunyi */
+    #wrapper.toggled #sidebar-wrapper {
+        margin-left: -250px;
+    }
+}
+
+/* --- PERBAIKAN UNTUK TOMBOL TOGGLE TERTUTUP --- */
+
+/* Atur posisi navbar atas agar bisa diberi z-index */
+#page-content-wrapper .navbar {
+    position: relative;
+    z-index: 1001; /* Angka ini harus lebih tinggi dari z-index sidebar (1000) */
+}
