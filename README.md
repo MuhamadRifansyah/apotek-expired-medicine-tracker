@@ -1,3 +1,15 @@
+<img width="1353" height="584" alt="image" src="https://github.com/user-attachments/assets/ebcaf094-26b8-4053-b0db-7308d2e5ab0a" />
+<img width="1358" height="598" alt="image" src="https://github.com/user-attachments/assets/eebdf411-7f5e-4d7e-8351-500587c3e37b" />
+<img width="1337" height="587" alt="image" src="https://github.com/user-attachments/assets/bee6a0d1-7348-4c79-ae3e-408dee447811" />
+<img width="1337" height="593" alt="image" src="https://github.com/user-attachments/assets/494f0824-2904-40c3-ae46-9e2093425717" />
+<img width="1338" height="582" alt="image" src="https://github.com/user-attachments/assets/4f2efd22-e5da-44a0-8e87-f39136453d67" />
+<img width="1331" height="589" alt="image" src="https://github.com/user-attachments/assets/ce0b1924-4f92-434b-be79-027992520dda" />
+<img width="1325" height="600" alt="image" src="https://github.com/user-attachments/assets/e69ad14d-1562-4eac-a57e-163d177d7e93" />
+<img width="1331" height="591" alt="image" src="https://github.com/user-attachments/assets/ee243a04-7cbd-4da8-bfbb-6ec447c82301" />
+
+DB-CLASS DIAGRAM
+<img width="621" height="674" alt="image" src="https://github.com/user-attachments/assets/79b96be9-f564-4e24-a829-aeec51d35694" />
+
 # Aplikasi Pelacakan Tanggal Kadaluarsa Obat (Apotek)
 
 Aplikasi Pelacakan Tanggal Kadaluarsa Obat adalah aplikasi berbasis web yang dirancang untuk membantu apotek dalam memantau masa berlaku obat secara **efektif, akurat, dan terintegrasi**. Aplikasi ini bertujuan untuk meminimalkan risiko penjualan obat kadaluarsa serta meningkatkan kualitas pelayanan dan keselamatan pasien.
@@ -51,10 +63,6 @@ Aplikasi ini dikembangkan sebagai:
 * Portofolio pengembangan aplikasi web
 * Studi kasus penerapan sistem informasi di bidang kesehatan
 
-## 👤 Pengembang
-
-**Muhamad Rifansyah**
-S1 Sistem Informasi (Fresh Graduate)
 
 ## 📌 Catatan
 
